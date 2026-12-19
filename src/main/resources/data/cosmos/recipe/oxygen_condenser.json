@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IGI",
+    "GCG",
+    "IFI"
+  ],
+  "key": {
+    "I": {
+      "item": "cosmos:meteorite_ingot"
+    },
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "C": {
+      "item": "cosmos:oxygen_cell"
+    },
+    "F": {
+      "item": "cosmos:space_frame_plate"
+    }
+  },
+  "result": {
+    "id": "cosmos:oxygen_condenser",
+    "count": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "cosmos:meteorite_block"
+    }
+  ],
+  "result": {
+    "id": "cosmos:meteorite_ingot",
+    "count": 9
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "cosmos:block/pcb_plant"
+    }
+  }
+}

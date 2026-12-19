@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "PPP",
+    "P P",
+    "PPP"
+  ],
+  "key": {
+    "P": {
+      "item": "cosmos:space_frame_plate"
+    }
+  },
+  "result": {
+    "id": "cosmos:space_frame",
+    "count": 4
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "cosmos:lunar_stone"
+    }
+  },
+  "result": {
+    "id": "cosmos:lunar_bricks",
+    "count": 4
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IPI",
+    "IFI",
+    "IRI"
+  ],
+  "key": {
+    "I": {
+      "item": "cosmos:meteorite_ingot"
+    },
+    "P": {
+      "item": "minecraft:piston"
+    },
+    "F": {
+      "item": "cosmos:space_frame_plate"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "id": "cosmos:docking_clamp",
+    "count": 1
+  }
+}

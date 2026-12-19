@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IGI",
+    "RCR",
+    "IPI"
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "G": {
+      "item": "minecraft:glass_pane"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "C": {
+      "item": "cosmos:stellar_core"
+    },
+    "P": {
+      "item": "cosmos:space_frame_plate"
+    }
+  },
+  "result": {
+    "id": "cosmos:solar_panel",
+    "count": 1
+  }
+}

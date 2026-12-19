@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IGI",
+    "SCS",
+    "IPI"
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:copper_ingot"
+    },
+    "G": {
+      "item": "cosmos:star_glass"
+    },
+    "S": {
+      "item": "cosmos:starsteel_ingot"
+    },
+    "C": {
+      "item": "cosmos:oxygen_cell"
+    },
+    "P": {
+      "item": "cosmos:space_frame_plate"
+    }
+  },
+  "result": {
+    "id": "cosmos:oxygen_distributor",
+    "count": 1
+  }
+}

@@ -1,0 +1,332 @@
+{
+  "rocket_launch": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "cosmos:rocket_launch",
+        "stream": false
+      }
+    ]
+  },
+  "rocket_landing": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "cosmos:rocket_landing",
+        "stream": false
+      }
+    ]
+  },
+  "docking": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "cosmos:docking",
+        "stream": false
+      }
+    ]
+  },
+  "crusher": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "cosmos:crusher",
+        "stream": false
+      }
+    ]
+  },
+  "separator": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "cosmos:separator",
+        "stream": false
+      }
+    ]
+  },
+  "furnace": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "cosmos:furnace",
+        "stream": false
+      }
+    ]
+  },
+  "press": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "cosmos:press",
+        "stream": false
+      }
+    ]
+  },
+  "assembler": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "cosmos:assembler",
+        "stream": false
+      }
+    ]
+  },
+  "solar_tracker": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "cosmos:solar_tracker",
+        "stream": false
+      }
+    ]
+  },
+  "energy_bank": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "cosmos:energy_bank",
+        "stream": false
+      }
+    ]
+  },
+  "condenser": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "cosmos:condenser",
+        "stream": false
+      }
+    ]
+  },
+  "airlock_controller": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "cosmos:airlock_controller",
+        "stream": false
+      }
+    ]
+  },
+  "docking_clamp": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "cosmos:docking_clamp",
+        "stream": false
+      }
+    ]
+  },
+  "rocket_assembler": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "cosmos:rocket_assembler",
+        "stream": false
+      }
+    ]
+  },
+  "fuel_refinery": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "cosmos:fuel_refinery",
+        "stream": false
+      }
+    ]
+  },
+  "seismic_scanner": {
+    "sounds": [
+      "cosmos:seismic_scanner"
+    ]
+  },
+  "quarry_drill": {
+    "sounds": [
+      "cosmos:quarry_drill"
+    ]
+  },
+  "deep_minehead": {
+    "sounds": [
+      "cosmos:deep_minehead"
+    ]
+  },
+  "oil_pumpjack": {
+    "sounds": [
+      "cosmos:oil_pumpjack"
+    ]
+  },
+  "gas_wellhead": {
+    "sounds": [
+      "cosmos:gas_wellhead"
+    ]
+  },
+  "water_pump": {
+    "sounds": [
+      "cosmos:water_pump"
+    ]
+  },
+  "atmosphere_intake": {
+    "sounds": [
+      "cosmos:atmosphere_intake"
+    ]
+  },
+  "ore_washer": {
+    "sounds": [
+      "cosmos:ore_washer"
+    ]
+  },
+  "blast_furnace": {
+    "sounds": [
+      "cosmos:blast_furnace"
+    ]
+  },
+  "arc_furnace": {
+    "sounds": [
+      "cosmos:arc_furnace"
+    ]
+  },
+  "alumina_plant": {
+    "sounds": [
+      "cosmos:alumina_plant"
+    ]
+  },
+  "electrolyzer": {
+    "sounds": [
+      "cosmos:electrolyzer"
+    ]
+  },
+  "titanium_reactor": {
+    "sounds": [
+      "cosmos:titanium_reactor"
+    ]
+  },
+  "rolling_mill": {
+    "sounds": [
+      "cosmos:rolling_mill"
+    ]
+  },
+  "foundry": {
+    "sounds": [
+      "cosmos:foundry"
+    ]
+  },
+  "oil_refinery": {
+    "sounds": [
+      "cosmos:oil_refinery"
+    ]
+  },
+  "gas_processor": {
+    "sounds": [
+      "cosmos:gas_processor"
+    ]
+  },
+  "cryogenic_plant": {
+    "sounds": [
+      "cosmos:cryogenic_plant"
+    ]
+  },
+  "silicon_purifier": {
+    "sounds": [
+      "cosmos:silicon_purifier"
+    ]
+  },
+  "chip_fabricator": {
+    "sounds": [
+      "cosmos:chip_fabricator"
+    ]
+  },
+  "pcb_plant": {
+    "sounds": [
+      "cosmos:pcb_plant"
+    ]
+  },
+  "avionics_lab": {
+    "sounds": [
+      "cosmos:avionics_lab"
+    ]
+  },
+  "battery_factory": {
+    "sounds": [
+      "cosmos:battery_factory"
+    ]
+  },
+  "composite_autoclave": {
+    "sounds": [
+      "cosmos:composite_autoclave"
+    ]
+  },
+  "ceramic_kiln": {
+    "sounds": [
+      "cosmos:ceramic_kiln"
+    ]
+  },
+  "cnc_mill": {
+    "sounds": [
+      "cosmos:cnc_mill"
+    ]
+  },
+  "metal_printer": {
+    "sounds": [
+      "cosmos:metal_printer"
+    ]
+  },
+  "tank_welder": {
+    "sounds": [
+      "cosmos:tank_welder"
+    ]
+  },
+  "engine_assembly": {
+    "sounds": [
+      "cosmos:engine_assembly"
+    ]
+  },
+  "engine_test_stand": {
+    "sounds": [
+      "cosmos:engine_test_stand"
+    ]
+  },
+  "vertical_assembly_hall": {
+    "sounds": [
+      "cosmos:vertical_assembly_hall"
+    ]
+  },
+  "rocket_transporter": {
+    "sounds": [
+      "cosmos:rocket_transporter"
+    ]
+  },
+  "launch_table": {
+    "sounds": [
+      "cosmos:launch_table"
+    ]
+  },
+  "service_tower": {
+    "sounds": [
+      "cosmos:service_tower"
+    ]
+  },
+  "cryogenic_storage": {
+    "sounds": [
+      "cosmos:cryogenic_storage"
+    ]
+  },
+  "deluge_system": {
+    "sounds": [
+      "cosmos:deluge_system"
+    ]
+  },
+  "flame_trench": {
+    "sounds": [
+      "cosmos:flame_trench"
+    ]
+  },
+  "mission_control": {
+    "sounds": [
+      "cosmos:mission_control"
+    ]
+  },
+  "tracking_radar": {
+    "sounds": [
+      "cosmos:tracking_radar"
+    ]
+  }
+}

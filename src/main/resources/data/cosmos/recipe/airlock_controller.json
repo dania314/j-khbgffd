@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IRI",
+    "GCG",
+    "IFI"
+  ],
+  "key": {
+    "I": {
+      "item": "cosmos:meteorite_ingot"
+    },
+    "R": {
+      "item": "minecraft:redstone_torch"
+    },
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "C": {
+      "item": "cosmos:stellar_core"
+    },
+    "F": {
+      "item": "cosmos:space_frame_plate"
+    }
+  },
+  "result": {
+    "id": "cosmos:airlock_controller",
+    "count": 1
+  }
+}

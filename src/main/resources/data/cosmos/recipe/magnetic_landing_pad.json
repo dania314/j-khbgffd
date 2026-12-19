@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "PPP",
+    "SCS",
+    "PPP"
+  ],
+  "key": {
+    "P": {
+      "item": "cosmos:space_frame_plate"
+    },
+    "S": {
+      "item": "minecraft:slime_ball"
+    },
+    "C": {
+      "item": "cosmos:stellar_core"
+    }
+  },
+  "result": {
+    "id": "cosmos:magnetic_landing_pad",
+    "count": 1
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " T ",
+    " F ",
+    " C "
+  ],
+  "key": {
+    "T": {
+      "item": "cosmos:oxygen_tank"
+    },
+    "F": {
+      "item": "cosmos:space_frame_plate"
+    },
+    "C": {
+      "item": "cosmos:stellar_core"
+    }
+  },
+  "result": {
+    "id": "cosmos:orbital_rocket",
+    "count": 1
+  }
+}

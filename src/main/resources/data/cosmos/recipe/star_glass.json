@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "GCG",
+    "C C",
+    "GCG"
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "C": {
+      "item": "cosmos:lunar_crystal"
+    }
+  },
+  "result": {
+    "id": "cosmos:star_glass",
+    "count": 4
+  }
+}

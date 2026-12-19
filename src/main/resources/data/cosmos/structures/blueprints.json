@@ -1,0 +1,78 @@
+{
+  "prospecting_station": {
+    "title": "Геологоразведочная станция",
+    "size": "5x3x5",
+    "controller": "seismic_scanner",
+    "layers": [
+      [
+        "HHHHH",
+        "H...H",
+        "H...H",
+        "H...H",
+        "HHHHH"
+      ],
+      [
+        "H...H",
+        "..S..",
+        ".....",
+        "..S..",
+        "H...H"
+      ],
+      [
+        ".....",
+        ".....",
+        "..C..",
+        ".....",
+        "....."
+      ]
+    ]
+  },
+  "ore_plant": {
+    "title": "Дробильно-обогатительная фабрика",
+    "size": "7x4x5",
+    "controller": "ore_washer",
+    "notes": "Корпус из station_hull, входные конвейерные порты и выходной контейнер."
+  },
+  "metallurgy_hall": {
+    "title": "Металлургический комплекс",
+    "size": "7x5x7",
+    "controller": "arc_furnace",
+    "notes": "Печь в центре, четыре опорные колонны, энергоблок и литейный выход."
+  },
+  "cryogenic_complex": {
+    "title": "Криогенный комплекс",
+    "size": "7x4x7",
+    "controller": "cryogenic_plant",
+    "notes": "Два резервуара, теплообменный модуль, насосный порт и изолированный контур."
+  },
+  "cleanroom": {
+    "title": "Чистая комната авионики",
+    "size": "7x4x5",
+    "controller": "chip_fabricator",
+    "notes": "Герметичный объём из star_glass и station_hull, контроллер и два технологических порта."
+  },
+  "composite_autoclave": {
+    "title": "Автоклав композитов",
+    "size": "5x4x5",
+    "controller": "composite_autoclave",
+    "notes": "Камера, дверь, силовой каркас и управляющий блок."
+  },
+  "engine_test": {
+    "title": "Испытательный комплекс",
+    "size": "9x5x7",
+    "controller": "engine_test_stand",
+    "notes": "Защитный экран, управляющий пункт, двигатель-макет и безопасный выходной канал."
+  },
+  "launch_complex": {
+    "title": "Стартовый комплекс",
+    "size": "11x9x11",
+    "controller": "launch_table",
+    "notes": "Стартовый стол, башня обслуживания, топливные резервуары, водяная завеса, газоотвод и ЦУП."
+  },
+  "vehicle_assembly": {
+    "title": "Монтажно-сборочный корпус",
+    "size": "9x9x9",
+    "controller": "vertical_assembly_hall",
+    "notes": "Вертикальная сборочная ячейка, подъёмная рама, энергопорт и контрольная консоль."
+  }
+}

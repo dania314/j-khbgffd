@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IFI",
+    "LCL",
+    "IFI"
+  ],
+  "key": {
+    "I": {
+      "item": "cosmos:meteorite_ingot"
+    },
+    "F": {
+      "item": "cosmos:space_frame_plate"
+    },
+    "L": {
+      "item": "minecraft:lava_bucket"
+    },
+    "C": {
+      "item": "cosmos:stellar_core"
+    }
+  },
+  "result": {
+    "id": "cosmos:alloy_furnace",
+    "count": 1
+  }
+}

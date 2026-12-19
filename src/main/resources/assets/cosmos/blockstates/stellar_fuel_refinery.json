@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "cosmos:block/stellar_fuel_refinery"
+    }
+  }
+}

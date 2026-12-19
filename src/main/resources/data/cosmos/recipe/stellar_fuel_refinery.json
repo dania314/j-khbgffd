@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IFI",
+    "SCS",
+    "IFI"
+  ],
+  "key": {
+    "I": {
+      "item": "cosmos:meteorite_ingot"
+    },
+    "F": {
+      "item": "cosmos:space_frame_plate"
+    },
+    "S": {
+      "item": "minecraft:blaze_powder"
+    },
+    "C": {
+      "item": "cosmos:stellar_core"
+    }
+  },
+  "result": {
+    "id": "cosmos:stellar_fuel_refinery",
+    "count": 1
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    "ICI",
+    " G "
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:glowstone_dust"
+    },
+    "I": {
+      "item": "cosmos:meteorite_ingot"
+    },
+    "C": {
+      "item": "cosmos:stellar_core"
+    }
+  },
+  "result": {
+    "id": "cosmos:stellar_fuel_cell",
+    "count": 2
+  }
+}

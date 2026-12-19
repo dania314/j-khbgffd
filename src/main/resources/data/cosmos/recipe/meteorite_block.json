@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "MMM",
+    "MMM",
+    "MMM"
+  ],
+  "key": {
+    "M": {
+      "item": "cosmos:meteorite_ingot"
+    }
+  },
+  "result": {
+    "id": "cosmos:meteorite_block",
+    "count": 1
+  }
+}

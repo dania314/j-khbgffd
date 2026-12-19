@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABA",
+    "BCB",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:iron_ingot"
+    },
+    "B": {
+      "item": "cosmos:space_frame_plate"
+    },
+    "C": {
+      "item": "cosmos:starsteel_ingot"
+    }
+  },
+  "result": {
+    "id": "cosmos:station_hull",
+    "count": 4
+  }
+}

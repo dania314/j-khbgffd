@@ -1,0 +1,184 @@
+{
+  "format_version": 1,
+  "title": "COSMOS — программа освоения космоса",
+  "stages": [
+    {
+      "id": "01",
+      "title": "Разведка и сырьё",
+      "tasks": [
+        "Построить сейсмостанцию",
+        "Найти месторождение железа, меди и бокситов",
+        "Построить карьерный бур и шахтный проходчик",
+        "Запустить нефтяную вышку и газовую скважину",
+        "Построить насосную станцию и воздухозаборник"
+      ],
+      "required_blocks": [
+        "seismic_scanner",
+        "quarry_drill",
+        "deep_minehead",
+        "oil_pumpjack",
+        "gas_wellhead",
+        "water_pump",
+        "atmosphere_intake"
+      ],
+      "reward": {
+        "experience": 125,
+        "item": "cosmos:stellar_core",
+        "count": 1
+      }
+    },
+    {
+      "id": "02",
+      "title": "Обогащение и металлургия",
+      "tasks": [
+        "Построить рудомойку и дробильную линию",
+        "Запустить доменную и электродуговую печи",
+        "Построить глинозёмный завод и электролизёр",
+        "Построить титановый реактор",
+        "Изготовить прокатный стан и литейный цех"
+      ],
+      "required_blocks": [
+        "ore_washer",
+        "blast_furnace",
+        "arc_furnace",
+        "alumina_plant",
+        "electrolyzer",
+        "titanium_reactor",
+        "rolling_mill",
+        "foundry"
+      ],
+      "reward": {
+        "experience": 150,
+        "item": "cosmos:stellar_core",
+        "count": 1
+      }
+    },
+    {
+      "id": "03",
+      "title": "Химия и криогеника",
+      "tasks": [
+        "Построить НПЗ и газоперерабатывающий завод",
+        "Построить электролизную станцию",
+        "Запустить криогенный комплекс",
+        "Получить игровые крио-компоненты и газовые баллоны"
+      ],
+      "required_blocks": [
+        "oil_refinery",
+        "gas_processor",
+        "electrolyzer",
+        "cryogenic_plant"
+      ],
+      "reward": {
+        "experience": 175,
+        "item": "cosmos:stellar_core",
+        "count": 1
+      }
+    },
+    {
+      "id": "04",
+      "title": "Электроника и авионика",
+      "tasks": [
+        "Очистить кварцевый песок",
+        "Построить чистую комнату и фабрику микрочипов",
+        "Построить завод печатных плат",
+        "Собрать авионику и аккумуляторный блок"
+      ],
+      "required_blocks": [
+        "silicon_purifier",
+        "chip_fabricator",
+        "pcb_plant",
+        "avionics_lab",
+        "battery_factory"
+      ],
+      "reward": {
+        "experience": 200,
+        "item": "cosmos:stellar_core",
+        "count": 1
+      }
+    },
+    {
+      "id": "05",
+      "title": "Композиты и термозащита",
+      "tasks": [
+        "Построить автоклав композитов",
+        "Построить керамическую печь",
+        "Изготовить композитные панели и теплозащитные плитки"
+      ],
+      "required_blocks": [
+        "composite_autoclave",
+        "ceramic_kiln"
+      ],
+      "reward": {
+        "experience": 225,
+        "item": "cosmos:stellar_core",
+        "count": 1
+      }
+    },
+    {
+      "id": "06",
+      "title": "Агрегаты и двигатель",
+      "tasks": [
+        "Построить станок ЧПУ и металлический 3D-принтер",
+        "Построить сварочный комплекс",
+        "Построить сборочный цех двигателей",
+        "Собрать игровой двигатель и баковый модуль"
+      ],
+      "required_blocks": [
+        "cnc_mill",
+        "metal_printer",
+        "tank_welder",
+        "engine_assembly"
+      ],
+      "reward": {
+        "experience": 250,
+        "item": "cosmos:stellar_core",
+        "count": 1
+      }
+    },
+    {
+      "id": "07",
+      "title": "Испытания и финальная сборка",
+      "tasks": [
+        "Построить огневой стенд",
+        "Провести игровую проверку двигателя",
+        "Построить монтажно-сборочный корпус",
+        "Собрать ступени и установить полезную нагрузку"
+      ],
+      "required_blocks": [
+        "engine_test_stand",
+        "vertical_assembly_hall",
+        "rocket_transporter"
+      ],
+      "reward": {
+        "experience": 275,
+        "item": "cosmos:stellar_core",
+        "count": 1
+      }
+    },
+    {
+      "id": "08",
+      "title": "Космодром и запуск",
+      "tasks": [
+        "Построить стартовый стол и башню обслуживания",
+        "Установить криогенное хранилище",
+        "Построить водоподавление и газоотвод",
+        "Построить ЦУП и радар слежения",
+        "Пройти игровой предстартовый чек-лист и выполнить запуск"
+      ],
+      "required_blocks": [
+        "launch_table",
+        "service_tower",
+        "cryogenic_storage",
+        "deluge_system",
+        "flame_trench",
+        "mission_control",
+        "tracking_radar"
+      ],
+      "reward": {
+        "experience": 300,
+        "item": "cosmos:stellar_core",
+        "count": 1
+      }
+    }
+  ]
+}

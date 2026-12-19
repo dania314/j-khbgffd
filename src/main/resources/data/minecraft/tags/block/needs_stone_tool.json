@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "cosmos:meteorite_ore",
+    "cosmos:meteorite_block",
+    "cosmos:station_hull",
+    "cosmos:airlock_frame",
+    "cosmos:oxygen_tank"
+  ]
+}
