@@ -11,6 +11,7 @@ import net.minecraft.sounds.SoundEvent;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
+import net.minecraft.world.ItemInteractionResult;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
@@ -32,7 +33,7 @@ public class MachineBlock extends Block {
     private final String statusKey;
     private final Supplier<SoundEvent> alternateSound;
 
-    private record Process(Item input, int count, Supplier<Item> output, int outputCount) { }
+    private record Process(Supplier<Item> input, int count, Supplier<Item> output, int outputCount) { }
 
     private static final Map<String, Process> PROCESSES = Map.ofEntries(
             entry("meteorite_crusher", Items.RAW_IRON, 1, ModItems.METEORITE_DUST, 1),
@@ -62,7 +63,17 @@ public class MachineBlock extends Block {
     );
 
     private static Map.Entry<String, Process> entry(String id, Item input, int count, DeferredHolder<Item, ? extends Item> output, int outputCount) {
-        return Map.entry(id, new Process(input, count, output::get, outputCount));
+        return Map.entry(id, new Process(() -> input, count, output::get, outputCount));
+    }
+
+    private static Map.Entry<String, Process> entry(String id, DeferredHolder<Item, ? extends Item> input, int count,
+                                                    DeferredHolder<Item, ? extends Item> output, int outputCount) {
+        return Map.entry(id, new Process(input::get, count, output::get, outputCount));
+    }
+
+    private static Map.Entry<String, Process> entry(String id, DeferredHolder<Item, ? extends Item> input, int count,
+                                                    Item output, int outputCount) {
+        return Map.entry(id, new Process(input::get, count, () -> output, outputCount));
     }
 
     public MachineBlock(BlockBehaviour.Properties properties, Supplier<SoundEvent> machineSound, String statusKey) {
@@ -92,26 +103,27 @@ public class MachineBlock extends Block {
     }
 
     @Override
-    public InteractionResult useItemOn(ItemStack held, BlockState state, Level level, BlockPos pos,
-                                       Player player, InteractionHand hand, BlockHitResult hit) {
-        if (level.isClientSide) return InteractionResult.SUCCESS;
+    public ItemInteractionResult useItemOn(ItemStack held, BlockState state, Level level, BlockPos pos,
+                                          Player player, InteractionHand hand, BlockHitResult hit) {
+        if (level.isClientSide) return ItemInteractionResult.SUCCESS;
         ResourceLocation key = BuiltInRegistries.BLOCK.getKey(this);
         Process process = PROCESSES.get(key.getPath());
         if (process == null) {
             player.displayClientMessage(Component.translatable("message.cosmos.machine.no_recipe"), true);
-            return InteractionResult.CONSUME;
+            return ItemInteractionResult.CONSUME;
         }
         if (!validateHull(level, pos)) {
             player.displayClientMessage(Component.translatable("message.cosmos.machine.structure_required",
                     countMissingHull(level, pos)), true);
             level.playSound(null, pos, machineSound.get(), SoundSource.BLOCKS, 0.4F, 0.65F);
-            return InteractionResult.CONSUME;
+            return ItemInteractionResult.CONSUME;
         }
         ItemStack input = player.getItemInHand(hand);
-        if (!input.is(process.input()) || input.getCount() < process.count()) {
+        Item requiredInput = process.input().get();
+        if (!input.is(requiredInput) || input.getCount() < process.count()) {
             player.displayClientMessage(Component.translatable("message.cosmos.machine.input_required",
-                    process.count(), process.input().getDescription()), true);
-            return InteractionResult.CONSUME;
+                    process.count(), requiredInput.getDescription()), true);
+            return ItemInteractionResult.CONSUME;
         }
         input.shrink(process.count());
         Item resultItem = process.output().get();
@@ -121,7 +133,7 @@ public class MachineBlock extends Block {
         level.levelEvent(2001, pos, Block.getId(state));
         player.displayClientMessage(Component.translatable("message.cosmos.machine.processed",
                 process.outputCount(), resultItem.getDescription()), true);
-        return InteractionResult.CONSUME;
+        return ItemInteractionResult.CONSUME;
     }
 
     /** A complete 3x3x3 shell: 26 space-frame blocks surrounding this controller. */
